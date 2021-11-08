@@ -1,0 +1,36 @@
+Welcome to the VRC-Avatar-PBR wiki!
+
+Here you will find all of the properties of my shader defined.
+-------------------------------------
+
+**Height (Meters)**: The Z height of the mesh used to normalize the AudioLink map. _Note that this is the height of the mesh (or UV), not the height of the object._
+
+**Number of Samples**: Sample count for reducing noise. 512 results in roughly a 10% performance drop.
+
+**Color**: The tint of the main texture.
+
+**Albedo (RGB/RGBA)**: The main texture.
+
+**Specular (BW)**: The specular map. Black is no reflection, white is total reflection.
+
+**Add Specular**: The amount of specular to add to the entire material.
+
+**Roughness (BW)**: The roughness map. Black is total smoothness, white is total roughness. _A smoothness map is the inverse of this._
+
+**Multiplier**: Multiplies the roughness by this value.
+
+**Normal**: Normal map.
+
+**Emission Color**: The tint of the emission texture.
+
+**Emission (RGB)**: The emission texture.
+
+**Emission Mask (BW)**: Alpha channel of emission texture.
+
+**Emission Strength**: Brightness of emission.
+
+**AudioLink Texture**: For internal use. Leave blank for best results.
+
+**AudioLink Color Key**: Color key for AudioLink use.
+
+**AudioLink Key Range**: How much each color channel can deviate from the respective color key channel for use in the key.
