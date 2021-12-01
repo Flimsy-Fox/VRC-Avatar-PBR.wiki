@@ -3,7 +3,7 @@ Welcome to the VRC-Avatar-PBR wiki!
 Here you will find all of the properties of my shader defined.
 -------------------------------------
 
-**Number of Samples**: Sample count for reducing noise. 512 results in roughly a 10% performance drop.
+**Number of Samples**: Sample count for reducing noise. 200 results in roughly a 10% performance drop.
 
 **Reflections Toggle**: Enables or disables reflection.
 
