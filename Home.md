@@ -5,6 +5,8 @@ Here you will find all of the properties of my shader defined.
 
 **Number of Samples**: Sample count for reducing noise. 200 results in roughly a 10% performance drop.
 
+**Lighting Multiplier**: May appear unrealisticly bright or dark in worlds with poor lighting. Adjust this value to compensate.
+
 **Reflections Toggle**: Enables or disables reflection.
 
 Albedo:
