@@ -29,7 +29,9 @@ Roughness:
 
 Normals:
 
->**Normal**: Normal map.
+>**Normal 1**: Normal map 1.
+
+>**Normal 2**: Normal map 2.
 
 >**Displacement map**: Toggle. If checked, treat the normal map as displacement.
 
