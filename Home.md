@@ -5,7 +5,7 @@ Here you will find all of the properties of my shader defined.
 
 **Number of Samples**: Sample count for reducing noise. 200 results in roughly a 10% performance drop.
 
-**Lighting Multiplier**: May appear unrealisticly bright or dark in worlds with poor lighting. Adjust this value to compensate.
+**Lighting Multiplier**: Set to 1 for best results. Will be deprecated in a future update.
 
 **Reflections Toggle**: Enables or disables reflection.
 
@@ -33,7 +33,7 @@ Normals:
 
 >**Normal 2**: Normal map 2.
 
->**Displacement map**: Toggle. If checked, treat the normal map as displacement.
+>**Displacement map**: Disabled. Will be re-enabled in Update 1.2.0.
 
 >**Distance (mm)**: How much the displacement map affects the mesh, in distance.
 
